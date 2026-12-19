@@ -36,7 +36,7 @@ jobs:
         run: ruff check app tests scripts
 
       - name: Run Pytest suite
-        run: pytest -v
+        run: python -m pytest -v
 
   frontend:
     name: Frontend Lint, Tests & Build

@@ -208,6 +208,24 @@
 
 ---
 
+## 12. GitHub Actions CI Pytest Collection Correction (`2026-12-19`)
+
+- **Reported Failure:** GitHub Actions `Backend Lint & Tests` failed during `Run Pytest suite` with `16` collection errors and exit code `2`.
+- **Reproduced Root Cause:** Running bare `pytest -v` in `backend/` without `PYTHONPATH=.` or `python -m pytest` omits the working directory from `sys.path`, causing `ModuleNotFoundError: No module named 'app'` across all `16` test modules (`collected 0 items / 16 errors`).
+- **Correction:** Updated `.github/workflows/ci.yml` from `pytest -v` to `python -m pytest -v` (zero application code, test, or scoring changes).
+- **Clean No-`.env` CI Simulation (isolated temp directory with only `app/`, `scripts/`, `tests/`, `requirements.txt`, zero `PYTHONPATH`, exact CI env vars):**
+  - `python -m ruff check app tests scripts`: **All checks passed!**
+  - `python -m pytest -v`: **62 passed, 6 third-party warnings in 8.51s**
+- **Workspace Regression Re-Verification:**
+  - Backend `ruff check app tests scripts`: **All checks passed!**
+  - Backend `python -m pytest -v`: **62 passed, 6 third-party warnings in 11.10s**
+  - Frontend `eslint .`: **0 errors, 0 warnings**
+  - Frontend `vitest run --run`: **9 test files passed (9), 30 tests passed (30) in 15.35s**
+  - Frontend `tsc -b && vite build`: **Succeeded (`✓ built in 9.22s`)**
+- **Remote GitHub Actions Status:** Unauthenticated REST API access to `github.com/kharizma23/kharizent-ai` returned HTTP `404` (private repository); remote CI pass/fail verification after push requires checking the **Actions** tab in a signed-in browser (reported as **pending remote verification**).
+
+---
+
 ## 6. Post-Submission Hardening Verification (`2026-12-19`, Twin Replay + Intent-Aware Copilot + Vector Reports)
 
 - **Backend Automated Suite (`pytest` + `ruff`):**
