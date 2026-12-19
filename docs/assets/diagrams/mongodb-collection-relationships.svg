@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="820" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1440" height="6" fill="#4F46E5"/>
+  <text x="40" y="42" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A">MongoDB Collection Relationship Diagram (kharizent_ai)</text>
+  <text x="40" y="66" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#475569">Actual 17 collections and 20 custom indexes scoped by authenticated user_id</text>
+  <line x1="40" y1="80" x2="1400" y2="80" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="590" y="120" width="260" height="108" rx="8" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="590" y="120" width="260" height="28" rx="8" fill="#4F46E5" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="591" y="138" width="258" height="10" fill="#4F46E5"/>
+  <text x="720.0" y="139" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">users</text>
+  <text x="720.0" y="168.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#475569">PK/UK: id (UUID)</text>
+  <text x="720.0" y="183.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#475569">UK: email (EmailStr)</text>
+  <text x="720.0" y="199.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#475569">password_hash (Argon2id)</text>
+  <text x="720.0" y="214.5" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#475569">onboarding_completed, role</text>  <rect x="55" y="115" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="55" y="115" width="290" height="28" rx="8" fill="#0F766E" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="56" y="133" width="288" height="10" fill="#0F766E"/>
+  <text x="200.0" y="134" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">refresh_sessions</text>
+  <text x="200.0" y="163" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="200.0" y="178" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">token_hash (SHA-256, UK)</text>
+  <text x="200.0" y="193" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">TTL expires_at</text>  <path d="M 590 175 L 470 175 L 470 166 L 345 166" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="55" y="250" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="55" y="250" width="290" height="28" rx="8" fill="#0F766E" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="56" y="268" width="288" height="10" fill="#0F766E"/>
+  <text x="200.0" y="269" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">student_profiles</text>
+  <text x="200.0" y="298" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">UK: user_id -&gt; users.id</text>
+  <text x="200.0" y="313" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">target_role_slug, skills</text>
+  <text x="200.0" y="328" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">weekly_hours, ai_consent</text>  <path d="M 590 175 L 470 175 L 470 301 L 345 301" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="55" y="385" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="55" y="385" width="290" height="28" rx="8" fill="#0F766E" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="56" y="403" width="288" height="10" fill="#0F766E"/>
+  <text x="200.0" y="404" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">resumes &amp; resume_analyses</text>
+  <text x="200.0" y="433" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="200.0" y="448" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">file_name, extracted_preview</text>
+  <text x="200.0" y="463" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">explicit &amp; mapped skills</text>  <path d="M 590 175 L 470 175 L 470 436 L 345 436" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="55" y="520" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="55" y="520" width="290" height="28" rx="8" fill="#0F766E" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="56" y="538" width="288" height="10" fill="#0F766E"/>
+  <text x="200.0" y="539" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">rolesync_comparisons</text>
+  <text x="200.0" y="568" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">UK: (user_id, comp_key)</text>
+  <text x="200.0" y="583" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">job_description, versions[]</text>
+  <text x="200.0" y="598" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">dedup fingerprint</text>  <path d="M 590 175 L 470 175 L 470 571 L 345 571" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="55" y="655" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="55" y="655" width="290" height="28" rx="8" fill="#0F766E" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="56" y="673" width="288" height="10" fill="#0F766E"/>
+  <text x="200.0" y="674" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">job_match_results</text>
+  <text x="200.0" y="703" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">Legacy unmerged rows</text>
+  <text x="200.0" y="718" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="200.0" y="733" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">(Preserved non-destructively)</text>  <path d="M 590 175 L 470 175 L 470 706 L 345 706" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="575" y="285" width="290" height="114" rx="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="575" y="285" width="290" height="28" rx="8" fill="#1E293B" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="576" y="303" width="288" height="10" fill="#1E293B"/>
+  <text x="720.0" y="304" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">skill_evidence (ProofVault)</text>
+  <text x="720.0" y="333" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="720.0" y="348" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">skill_id (canonical), source</text>
+  <text x="720.0" y="363" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">is_verified_source, calibrated</text>
+  <text x="720.0" y="378" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">applies_to_tech_competency</text>  <rect x="575" y="435" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="575" y="435" width="290" height="28" rx="8" fill="#1E293B" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="576" y="453" width="288" height="10" fill="#1E293B"/>
+  <text x="720.0" y="454" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">competency_snapshots</text>
+  <text x="720.0" y="483" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="720.0" y="498" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">trigger_event, role_slug</text>
+  <text x="720.0" y="513" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">compatibility_score, deltas</text>  <rect x="575" y="575" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="575" y="575" width="290" height="28" rx="8" fill="#1E293B" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="576" y="593" width="288" height="10" fill="#1E293B"/>
+  <text x="720.0" y="594" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">readiness_snapshots</text>
+  <text x="720.0" y="623" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="720.0" y="638" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">overall_readiness_index</text>
+  <text x="720.0" y="653" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">evidence_coverage_pct</text>  <rect x="575" y="700" width="290" height="78" rx="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="575" y="700" width="290" height="28" rx="8" fill="#1E293B" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="576" y="718" width="288" height="10" fill="#1E293B"/>
+  <text x="720.0" y="719" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">career_recommendations</text>
+  <text x="720.0" y="748" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="720.0" y="763" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">(Reserved collection)</text>  <line x1="720" y1="228" x2="720" y2="285" stroke="#4F46E5" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="727.5" y="247" width="41.0" height="15" rx="3" fill="#FFFFFF"/>
+  <text x="748" y="258" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#4F46E5">1 : N</text>  <line x1="720" y1="399" x2="720" y2="435" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="689.6" y="399.0" width="60.8" height="15" rx="3" fill="#FFFFFF"/>
+  <text x="720.0" y="410.0" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#1E293B">triggers</text>  <line x1="720" y1="537" x2="720" y2="575" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrow)"/>  <rect x="1095" y="115" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1095" y="115" width="290" height="28" rx="8" fill="#4F46E5" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1096" y="133" width="288" height="10" fill="#4F46E5"/>
+  <text x="1240.0" y="134" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">assessment_attempts</text>
+  <text x="1240.0" y="163" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="1240.0" y="178" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">track (apticore | technical)</text>
+  <text x="1240.0" y="193" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">accuracy_pct, domain_breakdown</text>  <path d="M 850 175 L 970 175 L 970 166 L 1095 166" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="1095" y="250" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1095" y="250" width="290" height="28" rx="8" fill="#4F46E5" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1096" y="268" width="288" height="10" fill="#4F46E5"/>
+  <text x="1240.0" y="269" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">interview_sessions</text>
+  <text x="1240.0" y="298" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="1240.0" y="313" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">interview_type, rubric v2.0</text>
+  <text x="1240.0" y="328" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">responses[], audit_corrections</text>  <path d="M 850 175 L 970 175 L 970 301 L 1095 301" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="1095" y="385" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1095" y="385" width="290" height="28" rx="8" fill="#4F46E5" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1096" y="403" width="288" height="10" fill="#4F46E5"/>
+  <text x="1240.0" y="404" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">learning_roadmaps</text>
+  <text x="1240.0" y="433" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">IDX: (user_id, target_role_slug)</text>
+  <text x="1240.0" y="448" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">milestones[], weekly_hours</text>
+  <text x="1240.0" y="463" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">topo prerequisite order</text>  <path d="M 850 175 L 970 175 L 970 436 L 1095 436" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="1095" y="520" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1095" y="520" width="290" height="28" rx="8" fill="#4F46E5" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1096" y="538" width="288" height="10" fill="#4F46E5"/>
+  <text x="1240.0" y="539" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">ai_conversations</text>
+  <text x="1240.0" y="568" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">user_id -&gt; users.id</text>
+  <text x="1240.0" y="583" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">session_id, question, mode</text>
+  <text x="1240.0" y="598" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">detected_intents, reply</text>  <path d="M 850 175 L 970 175 L 970 571 L 1095 571" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <rect x="1095" y="655" width="290" height="102" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1095" y="655" width="290" height="28" rx="8" fill="#4F46E5" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="1096" y="673" width="288" height="10" fill="#4F46E5"/>
+  <text x="1240.0" y="674" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">codearena_progress &amp; custom</text>
+  <text x="1240.0" y="703" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">UK: (user_id, problem_id)</text>
+  <text x="1240.0" y="718" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">atomic status, draft, bookmarks</text>
+  <text x="1240.0" y="733" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#475569">codearena_custom_problems</text>  <path d="M 850 175 L 970 175 L 970 706 L 1095 706" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#arrow)"/>
+  <text x="55" y="795" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" fill="#475569">Total in kharizent_ai: 17 collections • 20 custom indexes (non-destructive legacy index preservation enabled via ensure_collection_index).</text>
+  <text x="1400" y="806" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" fill="#94A3B8">KHARIZENT AI v0.3 — Verified Implementation Architecture</text>
+</svg>

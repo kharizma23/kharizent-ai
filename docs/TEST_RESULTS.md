@@ -233,6 +233,21 @@
 
 ---
 
+## 13. Portfolio Documentation & Visual Asset Verification Summary (`2026-12-19`)
+
+Distinct verification evidence layers preserved accurately across KHARIZENT AI `v0.3`:
+
+- **Backend Automated Tests (`python -m pytest -v`):** **62 passed** (6 third-party warnings).
+- **Frontend Automated Tests (`vitest run --run`):** **30 passed** across 9 test files.
+- **Live HTTP QA Suite (`http://127.0.0.1:8000`):** **25 passed, 0 failed**.
+- **Manual `BUG-30` Browser Regression (User-Confirmed):** **7 passed, 0 failed**.
+- **GitHub Actions CI Run #2 (`main`, `e59d6d6`):** **SUCCESS in 54 seconds** (Run #1 failure on `0be853d` preserved above as historical evidence).
+- **Original Chrome DevTools MCP Limitation:** Blocked (`DevToolsActivePort` unavailable on host).
+- **Later Isolated Playwright Screenshot Collection:** Successfully captured **29** authentic UI screenshots (`1920 × 1080` light/dark, `390 × 844` mobile) + **1** authentic PDF export render (`35_Generated_Career_Report.png`) + **11** SVG/PNG technical diagrams in external report assets (`13` curated PNG screenshots and `6` SVG diagrams committed under `docs/assets/`). *Screenshot collection verifies rendered presentation only and is **not** classified as comprehensive automated browser regression testing.*
+- **Unverified / Deferred Scope:** Full stop/restart persistence re-run (`QA-24`) was not re-executed during the final pre-publication pass; healthy running services were preserved untouched.
+
+---
+
 ## 6. Post-Submission Hardening Verification (`2026-12-19`, Twin Replay + Intent-Aware Copilot + Vector Reports)
 
 - **Backend Automated Suite (`pytest` + `ruff`):**

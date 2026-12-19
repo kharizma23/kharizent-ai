@@ -14,7 +14,7 @@ Run from the repository root:
 ```powershell
 python -m venv backend\.venv
 backend\.venv\Scripts\pip.exe install -r backend\requirements.txt
-Copy-Item backend\.env.example backend\.env -Force
+if (-not (Test-Path backend\.env)) { Copy-Item backend\.env.example backend\.env }
 ```
 
 Configure `backend\.env` using safe local values:
@@ -36,7 +36,7 @@ Run from the repository root:
 ```powershell
 cd frontend
 npm ci
-Copy-Item .env.example .env -Force
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 ```
 
 ## 4. Explicit Database Modes & Running the Application (PowerShell 5.1)

@@ -7,13 +7,13 @@ Thank you for reviewing KHARIZENT AI. Release **v0.3** is currently **feature-fr
    ```powershell
    python -m venv backend\.venv
    backend\.venv\Scripts\pip.exe install -r backend\requirements.txt
-   Copy-Item backend\.env.example backend\.env -Force
+   if (-not (Test-Path backend\.env)) { Copy-Item backend\.env.example backend\.env }
    ```
 2. **Frontend (Node.js 20/22+):**
    ```powershell
    cd frontend
    npm ci
-   Copy-Item .env.example .env -Force
+   if (-not (Test-Path .env)) { Copy-Item .env.example .env }
    ```
 3. **Database:** Start local MongoDB Community Server on `127.0.0.1:27017` (`DATABASE_MODE=local`) or configure Atlas TLS credentials in `backend/.env` (`DATABASE_MODE=atlas`). Never commit `.env`.
 
