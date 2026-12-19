@@ -331,9 +331,17 @@ See [SECURITY.md](SECURITY.md) and [docs/SECURITY_AND_PRIVACY.md](docs/SECURITY_
 
 ---
 
-## 18. Documentation Index
+## 18. Project Report
 
-- **Visual Showcase & Release:** [Application Showcase](docs/APPLICATION_SHOWCASE.md) · [Changelog](CHANGELOG.md) · [Security Policy](SECURITY.md) · [Contributing Guide](CONTRIBUTING.md)
+The complete **48-page** finalized academic project report submitted to **Bannari Amman Institute of Technology** (B.E. Electronics and Communication Engineering) documents the system design, mathematical formulation, implementation details, experimental evaluation, testing evidence, and conclusions for **KHARIZENT AI v0.3**.
+
+- **Document:** [KHARIZENT AI Final Project Report (PDF, 48 pages)](docs/KHARIZENT_AI_Final_Report.pdf)
+
+---
+
+## 19. Documentation Index
+
+- **Report, Showcase & Release:** [Academic Project Report (PDF)](docs/KHARIZENT_AI_Final_Report.pdf) · [Application Showcase](docs/APPLICATION_SHOWCASE.md) · [Changelog](CHANGELOG.md) · [Security Policy](SECURITY.md) · [Contributing Guide](CONTRIBUTING.md)
 - **Setup & Evaluation:** [Installation Guide](docs/INSTALLATION_GUIDE.md) · [User Guide](docs/USER_GUIDE.md) · [25-Step Demo Script](docs/DEMO_SCRIPT.md) · [Viva & Submission Guide](docs/VIVA_AND_SUBMISSION_GUIDE.md)
 - **Architecture & Design:** [Product Requirements](docs/PRODUCT_REQUIREMENTS.md) · [System Architecture](docs/SYSTEM_ARCHITECTURE.md) · [Algorithms](docs/ALGORITHMS.md) · [API Specification](docs/API_SPECIFICATION.md) · [Database Schema](docs/DATABASE_SCHEMA.md) · [Design System](docs/DESIGN_SYSTEM.md) · [Decision Log](docs/DECISION_LOG.md) · [Project Novelty](docs/PROJECT_NOVELTY.md)
 - **Quality & Security:** [Bug Report](docs/BUG_REPORT.md) · [Test Results](docs/TEST_RESULTS.md) · [QA Test Plan](docs/QA_TEST_PLAN.md) · [Functional Test Results](docs/FUNCTIONAL_TEST_RESULTS.md) · [Security & Privacy](docs/SECURITY_AND_PRIVACY.md) · [Development Tracker](docs/DEVELOPMENT_TRACKER.md)
