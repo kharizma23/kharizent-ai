@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+.pnp
+.pnp.js
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+*.pem
+*.key
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+frontend/dist-ssr/
+*.tsbuildinfo
+
+# Logs, databases, and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+logs/
+tmp/
+temp/
+*.tmp
+*.sqlite
+*.sqlite3
+*.db
+
+# Testing & Playwright
+frontend/test-results/
+frontend/playwright-report/
+playwright/.cache/
+
+# OS, Editor & Runtime Artifacts
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.kharizent_local_pids.json
+*.zip

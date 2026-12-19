@@ -1,0 +1,1 @@
+"""KHARIZENT AI backend package."""
