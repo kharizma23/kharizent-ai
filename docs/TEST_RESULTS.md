@@ -222,7 +222,14 @@
   - Frontend `eslint .`: **0 errors, 0 warnings**
   - Frontend `vitest run --run`: **9 test files passed (9), 30 tests passed (30) in 15.35s**
   - Frontend `tsc -b && vite build`: **Succeeded (`✓ built in 9.22s`)**
-- **Remote GitHub Actions Status:** Unauthenticated REST API access to `github.com/kharizma23/kharizent-ai` returned HTTP `404` (private repository); remote CI pass/fail verification after push requires checking the **Actions** tab in a signed-in browser (reported as **pending remote verification**).
+- **Remote GitHub Actions Status (Historical Defect Resolution + Final Verified Run):**
+  - **Run #1 (Historical Failure — Preserved as Evidence):** `Backend Lint & Tests` on initial release commit `0be853d` failed during `Run Pytest suite` in `26s` (`6 warnings, 16 errors in 1.14s`, `Error: Process completed with exit code 2.`) due to bare `pytest -v` missing `backend/` on `sys.path`.
+  - **Run #2 (User-Verified via Signed-In GitHub Browser):**
+    - Workflow / Run: `Fix GitHub CI backend pytest import path` (CI #2)
+    - Commit: `e59d6d6`
+    - Branch: `main`
+    - Result: **SUCCESS (green check)**
+    - Duration: **54 seconds**
 
 ---
 

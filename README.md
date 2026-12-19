@@ -231,6 +231,7 @@ npm run build
 | CodeArena Dataset Audit | **PASS** (`102` original problems, `17` topics, `34 Easy / 34 Medium / 34 Hard`) |
 | Live Local HTTP QA Suite (`http://127.0.0.1:8000`) | **PASS** (`25/25 checks`, Gemini `verified_live`, non-mutating ProofVault verified) |
 | `BUG-30` Manual Browser Retest (User-Confirmed) | **PASS** (`7/7 checks`: mixed `0h`, all `0h`, `#1/#1/#3` ties, negative, decimal `1.5h -> 2.333 pts/h`, blank, ProofVault integrity) |
+| GitHub Actions CI #2 (`main`, commit `e59d6d6`, User-Verified) | **SUCCESS** (`54s`, following `pytest -v` → `python -m pytest -v` fix; CI #1 `0be853d` failure preserved in `docs/TEST_RESULTS.md`) |
 | Automated Browser DevTools Inspection | **BLOCKED** (`DevToolsActivePort` unavailable on host) |
 
 Detailed test matrices and defect history are documented in [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md) and [docs/BUG_REPORT.md](docs/BUG_REPORT.md).
